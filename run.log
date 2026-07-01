@@ -1,0 +1,13 @@
+2026-07-01 22:33:46 [INFO] ============================================================
+2026-07-01 22:33:46 [INFO] Job started
+2026-07-01 22:33:46 [INFO] ============================================================
+2026-07-01 22:33:46 [INFO] Configuration loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-07-01 22:33:46 [INFO] Validation success — configuration is valid
+2026-07-01 22:33:46 [DEBUG] NumPy random seed set to 42
+2026-07-01 22:33:46 [INFO] Dataset loaded successfully — 10000 rows
+2026-07-01 22:33:46 [DEBUG] Columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-07-01 22:33:46 [INFO] Number of rows: 10000
+2026-07-01 22:33:46 [INFO] Rolling mean computed (window=5)
+2026-07-01 22:33:46 [INFO] Signal generation completed
+2026-07-01 22:33:46 [INFO] Metrics written to metrics.json
+2026-07-01 22:33:46 [INFO] Job completed — status=success

@@ -1,0 +1,9 @@
+# MLOps Pipeline Configuration
+# ─────────────────────────────
+# seed    — Random seed for reproducibility.
+# window  — Rolling window size for the moving average.
+# version — Pipeline version tag included in metrics output.
+
+seed: 42
+window: 5
+version: "v1"
